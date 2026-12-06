@@ -1,0 +1,29 @@
+{
+  "name": "gateguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-Performance API Analytics & Rate-Limiting Reverse Proxy",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm --filter @gateguard/db build && pnpm -r build",
+    "db:push": "pnpm --filter @gateguard/db db:push",
+    "db:studio": "pnpm --filter @gateguard/db db:studio",
+    "seed": "pnpm --filter @gateguard/api seed"
+  },
+  "keywords": [
+    "api-gateway",
+    "reverse-proxy",
+    "rate-limiting",
+    "analytics",
+    "redis",
+    "postgresql",
+    "nextjs",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT"
+}
